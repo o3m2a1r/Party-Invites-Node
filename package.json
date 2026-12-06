@@ -4,7 +4,8 @@
   "description": "party-invites using node.js",
   "main": "party.js",
   "scripts": {
-    "test": "start"
+    "test": "start",
+    "start": "node party.js"
   },
   "repository": {
     "type": "git",
