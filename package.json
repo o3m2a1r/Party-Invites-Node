@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/o3m2a1r/party-invites-node/issues"
   },
-  "homepage": "https://github.com/o3m2a1r/party-invites-node#readme"
+  "homepage": "https://github.com/o3m2a1r/party-invites-node#readme",
+  "dependencies": {
+    "express": "4.x"
+  }
 }
