@@ -1,0 +1,19 @@
+{
+  "name": "party-invites",
+  "version": "1.0.0",
+  "description": "party-invites using node.js",
+  "main": "party.js",
+  "scripts": {
+    "test": "start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/o3m2a1r/party-invites-node.git"
+  },
+  "author": "omar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/o3m2a1r/party-invites-node/issues"
+  },
+  "homepage": "https://github.com/o3m2a1r/party-invites-node#readme"
+}
