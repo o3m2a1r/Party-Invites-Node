@@ -15,5 +15,8 @@ app.get('/', function(req, res){
   res.render('home',{greeting : greeting});
 });
 
+app.get('/rsvpform', function(req, res){
+  res.render('rsvpform');
+})
 
 app.listen(8080);
