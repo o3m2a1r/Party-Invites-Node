@@ -1,6 +1,11 @@
 
 var express = require('express');
 var app = express();
+var guestResponse = require('./models/guest-response.js').getResponse;
+
+app.use(require('body-parser')());
+
+var responses = [];
 
 var hour = Date.now.hour;
 var greeting = hour < 12 ? "Good Morning" : "Good Evening";
@@ -17,6 +22,11 @@ app.get('/', function(req, res){
 
 app.get('/rsvpform', function(req, res){
   res.render('rsvpform');
-})
+});
+
+app.post('/rsvpform', function(req, res){
+  responses.push(guestResponse(req.body.name,req.body.email,req.body.phone,req.body.willAttend));
+  res.render('rsvpform');
+});
 
 app.listen(8080);

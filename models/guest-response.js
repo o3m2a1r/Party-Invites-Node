@@ -6,4 +6,4 @@ function guestResponse(){
     willAttend : arguments[3]
   }
 }
-exports.guestResponse;
+exports.getResponse = guestResponse;
