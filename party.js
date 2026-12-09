@@ -27,6 +27,7 @@ app.get('/rsvpform', function(req, res){
 app.post('/rsvpform', function(req, res){
   responses.push(guestResponse(req.body.name,req.body.email,req.body.phone,req.body.willAttend));
   res.render('rsvpform');
+  console.log(responses);
 });
 
 app.listen(8080);
