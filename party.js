@@ -25,9 +25,10 @@ app.get('/rsvpform', function(req, res){
 });
 
 app.post('/rsvpform', function(req, res){
-  responses.push(guestResponse(req.body.name,req.body.email,req.body.phone,req.body.willAttend));
-  res.render('rsvpform');
-  console.log(responses);
+  var resp = guestResponse(req.body.name,req.body.email,req.body.phone,req.body.willAttend);
+  responses.push(resp);
+  
+  res.render('thanks',{response : resp});
 });
 
 app.listen(8080);
