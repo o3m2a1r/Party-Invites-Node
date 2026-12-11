@@ -27,8 +27,11 @@ app.get('/rsvpform', function(req, res){
 app.post('/rsvpform', function(req, res){
   var resp = guestResponse(req.body.name,req.body.email,req.body.phone,req.body.willAttend);
   responses.push(resp);
-  
   res.render('thanks',{response : resp});
 });
+
+app.get('/list',function(req,res){
+  res.render('list',{responses: responses.filter(function(x) { return x.willAttend;})});
+})
 
 app.listen(8080);
