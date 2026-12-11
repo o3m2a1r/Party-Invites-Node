@@ -6,7 +6,7 @@ function parseBool(str)
   else if(str == 'false'){
     return false;
   } else {
-    return undefined;
+    return null;
   }
 }
 function guestResponse(){
