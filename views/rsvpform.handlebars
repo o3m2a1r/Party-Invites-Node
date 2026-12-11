@@ -8,15 +8,15 @@
  <form action="RsvpForm" method="post">
 <p>
 <label for="name">Your name:</label>
-<input type="text" name="name" />
+<input type="text" name="name" required />
 </p>
 <p>
 <label for="email">Your email:</label>
-<input type="email" name = "email" />
+<input type="email" name = "email" required />
 </p>
 <p>
 <label for="phone">Your phone:</label>
-<input type = "text" name="phone" /></p>
+<input type = "text" name="phone" required pattern="[0-9]+" /></p>
 <p>
 <label>Will you attend?</label>
 <select name="willAttend">
