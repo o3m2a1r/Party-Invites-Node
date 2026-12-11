@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta name="viewport" content="width=device-width" />
+ <title>Responses</title>
+</head>
+<body>
+<h2>Here is the list of people attending the party</h2>
+ <table>
+ <thead>
+ <tr>
+ <th>Name</th>
+ <th>Email</th>
+ <th>Phone</th>
+ </tr>
+ </thead>
+ <tbody>
+ {{#each responses}} (PartyInvites.Models.GuestResponse r in Model) {
+ <tr>
+ <td>{{responses.name}}</td>
+ <td>{{responses.email}}</td>
+ <td>{{responses.Phone}}</td>
+ </tr>
+ {{/each}}
+ </tbody>
+ </table>
+</body>
+</html>
