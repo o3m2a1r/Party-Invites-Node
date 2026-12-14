@@ -1,28 +1,34 @@
 <!DOCTYPE html>
 <html>
+
 <head>
- <meta name="viewport" content="width=device-width" />
- <title>Responses</title>
+    <meta name="viewport" content="width=device-width" />
+    <title>Responses</title>
+    <link rel="stylesheet" href="/style/bootstrap.css" />
 </head>
+
 <body>
-<h2>Here is the list of people attending the party</h2>
- <table>
- <thead>
- <tr>
- <th>Name</th>
- <th>Email</th>
- <th>Phone</th>
- </tr>
- </thead>
- <tbody>
- {{#each responses}} 
- <tr>
- <td>{{this.name}}</td>
- <td>{{this.email}}</td>
- <td>{{this.phone}}</td>
- </tr>
- {{/each}}
- </tbody>
- </table>
+    <h2>Here is the list of people attending the party</h2>
+    <div class="panel-body">
+        <table class="table table-sm table-striped table-bordered">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{#each responses}}
+                <tr>
+                    <td>{{this.name}}</td>
+                    <td>{{this.email}}</td>
+                    <td>{{this.phone}}</td>
+                </tr>
+                {{/each}}
+            </tbody>
+        </table>
+    </div>
 </body>
+
 </html>
