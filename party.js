@@ -16,6 +16,8 @@ var handlebars = require('express-handlebars')
 app.engine('handlebars',handlebars.engine);
 app.set('view engine', 'handlebars');
 
+app.use(express.static(__dirname + '/public'));
+
 app.get('/', function(req, res){
   res.render('home',{greeting : greeting});
 });
@@ -32,6 +34,6 @@ app.post('/rsvpform', function(req, res){
 
 app.get('/list',function(req,res){
   res.render('list',{responses: responses.filter(function(x) { return x.willAttend;})});
-})
+});
 
 app.listen(8080);
